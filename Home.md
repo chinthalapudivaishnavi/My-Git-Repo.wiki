@@ -1,0 +1,3 @@
+Welcome to the My-Git-Repo wiki!
+
+Lets start learning Git from today...
